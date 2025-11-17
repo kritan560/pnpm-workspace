@@ -1,0 +1,21 @@
+{
+  "name": "my-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [],
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./apps/*\" start:dev",
+    "build": "pnpm -r --filter \"./apps/*\" build",
+    "install:all": "pnpm -w install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0",
+    "cross-env": "^7.0.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0"
+}
